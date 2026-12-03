@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Coding Bootcamp Leaderboard and Streak Tracker
 
 A beginner-friendly Python program that totals problem-solving points, tracks challenge-day streaks, checks recent activity, and prints a leaderboard.
@@ -34,3 +35,7 @@ Users are sorted from highest to lowest total score. If two users have the same 
 ## Current limitation
 
 Submissions are kept in memory while the program runs. They are not saved after it closes, so each run starts with an empty tracker.
+=======
+# myfirstpythonproject
+CODING-BOOTCAMP-TRACKER
+>>>>>>> db1a18c6c95dccca551876a3785bfa0aab01bcf2
